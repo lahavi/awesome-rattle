@@ -61,6 +61,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Anthropic releases Rattle, a formally verified language](https://xenospectrum.com/en/anthropic-rattle-verified-zlib/) - A close reading of the verified zlib demo, its specification, and its benchmark setup, also in Japanese.
 - [Anthropic mathematician claims to prove the Riemann hypothesis](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/) - Background on the proof that AnTT later translated.
 - [The Riemann hypothesis, AI, and a proof no human can read](https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276) - Why a machine-checked formalization alone does not settle the proof for mathematicians.
+- [I benchmarked Anthropic's new verified language against C, Rust and Java, for $0](https://dhananjayan.com/blog/rattle-benchmarks) - Matrix multiplication and Levenshtein distance timed on GitHub's free runners, with the machine code showing why the Rust dialect's overflow checks keep one loop scalar.
 
 ## Discussion
 
@@ -103,6 +104,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattledex](https://github.com/Decryptu/rattledex) - A terminal Pokémon sprite viewer in the Rust dialect, compared with the same program in Zig and Go.
 - [RattleSnake](https://github.com/SamG-Coder/RattleSnake) - A Windows rendering and game engine on an experimental, unverified Win64 backend.
 - [otp-rattle](https://github.com/jaher/otp-rattle) - An Erlang/OTP virtual machine in Rattle with AnTT models of its behaviours, built without proofs.
+- [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - A 32-bit Roaring bitmap library with AnTT proofs for conversions between arrays and bitmaps.
 - [coilson](https://github.com/iluebbe/coilson) - JSON with proved contracts, one of nine small libraries that also cover [Hex and Base64](https://github.com/iluebbe/coilback), [CSV](https://github.com/iluebbe/coilcsv), [QR codes](https://github.com/iluebbe/coiltile), [Reed-Solomon codes](https://github.com/iluebbe/coilmend), [dates](https://github.com/iluebbe/coildate), [diffs](https://github.com/iluebbe/coildiff), [shortest paths](https://github.com/iluebbe/coilroute), and [regular expressions](https://github.com/iluebbe/coilregex).
 
 ### Proofs in AnTT
