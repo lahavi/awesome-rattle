@@ -103,6 +103,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattledex](https://github.com/Decryptu/rattledex) - A terminal Pokémon sprite viewer in the Rust dialect, compared with the same program in Zig and Go.
 - [RattleSnake](https://github.com/SamG-Coder/RattleSnake) - A Windows rendering and game engine on an experimental, unverified Win64 backend.
 - [otp-rattle](https://github.com/jaher/otp-rattle) - An Erlang/OTP virtual machine in Rattle with AnTT models of its behaviours, built without proofs.
+- [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - A 32-bit Roaring bitmap library with AnTT proofs for conversions between arrays and bitmaps.
 
 ### Proofs in AnTT
 
