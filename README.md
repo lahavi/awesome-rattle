@@ -84,6 +84,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Lists what a person still has to review in a proved program and flags contracts that say less than they seem to.
 - [codeql-rattle](https://github.com/flisk-sh/codeql-rattle) - Lexer-based checks of Rattle sources and build files that report to GitHub code scanning.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Extracts contracts with Rattle's own parser and diffs them between commits.
+- [rattle-lens](https://github.com/Aschere1/rattle-lens) - Browser workbench, CLI, stdio MCP server, and Claude Code hook that translates AnTT contracts and flags twelve threat-model traps.
 
 ### Getting Started
 
