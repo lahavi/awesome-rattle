@@ -88,6 +88,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Lists what a person still has to review in a proved program and flags contracts that say less than they seem to.
 - [codeql-rattle](https://github.com/flisk-sh/codeql-rattle) - Lexer-based checks of Rattle sources and build files that report to GitHub code scanning.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Extracts contracts with Rattle's own parser and diffs them between commits.
+- [Maracas](https://github.com/mysticriverx/maracas) - A merge gate that accepts an agent's change only if it proves against a locked spec and still matches the original C under differential fuzzing.
 
 ### Getting Started
 
@@ -96,6 +97,8 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-skill](https://github.com/gizmax/rattle-skill) - A Rattle and AnTT skill for Claude Code, Claude.ai, and Codex, with reference guides and a project generator.
 - [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - A guide site with a map of the release, Rattle for Rust programmers, and annotated examples.
 - [rattlings](https://github.com/fkodom/rattlings) - Small rustlings-style exercises for reading and writing Rattle, not yet checked by the compiler.
+- [Rattle by Example](https://rattlebyexample.com/) - Illustrated lessons pair annotated programs with small edits and recorded compiler or test output.
+- [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
 - [Rattlery](https://rattlery.dev) - Package manager and registry for Rattle, with signed uploads in a public log and proof re-checks.
 
 ## Projects
@@ -117,6 +120,8 @@ This list is community-maintained and not affiliated with Anthropic.
 - [evm-rattle](https://github.com/jiayaoqijia/evm-rattle) - An Ethereum Virtual Machine whose opcodes are proved against a specification that follows Ethereum's execution-specs, tested on the official test suite.
 - [Rattletoads](https://github.com/sadovsky/rattletoads) - An NES emulator proved against its own hardware specification, with a proved replay checker for tool-assisted speedruns.
 - [curdle](https://github.com/oddurs/curdle) - A curl-like HTTP/1.1 and TLS 1.3 client with no C or Rust dependencies, proved panic free, with proofs checked in CI.
+- [rattle-async](https://github.com/danieljohnmorris/rattle-async) - Async networking runtime with AnTT contracts on its core scheduler, queue, timer, and DNS state machines; OS reactor drivers are built unproved.
+- [rattle-tls](https://github.com/danieljohnmorris/rattle-tls) - TLS 1.3 client and server library with AnTT contracts on its handshake state machine, record bounds, and X.509 policy; cryptography and transport I/O are built unproved.
 
 ### Proofs in AnTT
 
