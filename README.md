@@ -92,6 +92,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-skill](https://github.com/gizmax/rattle-skill) - A Rattle and AnTT skill for Claude Code, Claude.ai, and Codex, with reference guides and a project generator.
 - [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - A guide site with a map of the release, Rattle for Rust programmers, and annotated examples.
 - [rattlings](https://github.com/fkodom/rattlings) - Small rustlings-style exercises for reading and writing Rattle, not yet checked by the compiler.
+- [RattleMac](https://github.com/Etan330/rattle-mac) - Dual-engine macOS CLI bridge and zero-dependency MCP server for upstream x86-64 AnTT and Rattle workflows via OrbStack Rosetta 2 or SSH with leak-proof sync and local error path remapping.
 
 ## Projects
 
