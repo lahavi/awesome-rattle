@@ -96,7 +96,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-skill](https://github.com/gizmax/rattle-skill) - A Rattle and AnTT skill for Claude Code, Claude.ai, and Codex, with reference guides and a project generator.
 - [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - A guide site with a map of the release, Rattle for Rust programmers, and annotated examples.
 - [rattlings](https://github.com/fkodom/rattlings) - Small rustlings-style exercises for reading and writing Rattle, not yet checked by the compiler.
-- [Rattlery](https://rattlery.dev) - A package hub with a public log of every signed upload, a proof re-check of each version with a pinned compiler and the rtly client to add, verify and publish packages.
+- [Rattlery](https://rattlery.dev) - Package manager and registry for Rattle, with signed uploads in a public log and proof re-checks.
 
 ## Projects
 
