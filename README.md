@@ -92,6 +92,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-skill](https://github.com/gizmax/rattle-skill) - A Rattle and AnTT skill for Claude Code, Claude.ai, and Codex, with reference guides and a project generator.
 - [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - A guide site with a map of the release, Rattle for Rust programmers, and annotated examples.
 - [rattlings](https://github.com/fkodom/rattlings) - Small rustlings-style exercises for reading and writing Rattle, not yet checked by the compiler.
+- [Rattle A to Z](https://github.com/Beig-Rules/awesome-rattle) - A guide to the language, contracts, AnTT, and the trust gaps, with proved examples, in English and Persian.
 
 ## Projects
 
