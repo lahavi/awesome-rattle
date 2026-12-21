@@ -139,6 +139,7 @@ This list is community-maintained and not affiliated with Anthropic.
 ## Related Lists
 
 - [awesome-rattle (mikamika06)](https://github.com/mikamika06/awesome-rattle) - Another community list, including the research papers Rattle builds on.
+- [made with rattle](https://madewithrattle.com/) - An unofficial catalogue of Rattle programs and proofs, one page each with its contract quoted from source and how far its proof reaches.
 
 ## Contributing
 
