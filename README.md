@@ -44,6 +44,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [AnTT](https://github.com/anthropics/rattle/blob/main/antt/README.md) - The proof assistant, its build, and its trusted base.
 - [AnTT primer](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md) - An introduction to writing AnTT contracts and proofs, written for an agent that writes proofs.
 - [x86 model](https://github.com/anthropics/rattle/blob/main/x86-model/README.md) - The formal model of x86 processors and Linux processes, and how to build it.
+- [Threat model details](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL_DETAILS.md) - What a proved build guarantees, what the compiler's own proofs say, and each trusted component in depth.
 
 ### Official Demos
 
@@ -62,6 +63,9 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Anthropic mathematician claims to prove the Riemann hypothesis](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/) - Background on the proof that AnTT later translated.
 - [The Riemann hypothesis, AI, and a proof no human can read](https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276) - Why a machine-checked formalization alone does not settle the proof for mathematicians.
 - [I benchmarked Anthropic's new verified language against C, Rust and Java, for $0](https://dhananjayan.com/blog/rattle-benchmarks) - Matrix multiplication and Levenshtein distance timed on GitHub's free runners, with the machine code showing why the Rust dialect's overflow checks keep one loop scalar.
+- [Anthropic Rattle explained: vs Rust, Verus, Lean](https://www.alekseialeinikov.com/en/blog/topics/ai/anthropic-rattle-explained-verified-language-vs-rust) - Counts the repository's code and proofs, runs AnTT on its standard library and Mathlib translation, and compares where each tool's proof stops.
+- [Building Anthropic's Rattle from source](https://geekcoding101.com/posts/build-anthropic-rattle-from-source) - The full bootstrap on an 8-vCPU cloud machine, with wall time, peak memory, disk use, and cost.
+- [rattle-bench](https://github.com/weklund/rattle-bench) - Thirteen benchmark experiments against pinned Rust and zlib builds, including measured compile times, with raw logs and disassembly.
 
 ## Discussion
 
@@ -92,7 +96,8 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-skill](https://github.com/gizmax/rattle-skill) - A Rattle and AnTT skill for Claude Code, Claude.ai, and Codex, with reference guides and a project generator.
 - [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - A guide site with a map of the release, Rattle for Rust programmers, and annotated examples.
 - [rattlings](https://github.com/fkodom/rattlings) - Small rustlings-style exercises for reading and writing Rattle, not yet checked by the compiler.
-- [RattleMac](https://github.com/Etan330/rattle-mac) - Dual-engine macOS CLI bridge and zero-dependency MCP server for upstream x86-64 AnTT and Rattle workflows via OrbStack Rosetta 2 or SSH with leak-proof sync and local error path remapping.
+- [Rattle by Example](https://rattlebyexample.com/) - Illustrated lessons pair annotated programs with small edits and recorded compiler or test output.
+- [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
 
 ## Projects
 
@@ -107,19 +112,28 @@ This list is community-maintained and not affiliated with Anthropic.
 - [otp-rattle](https://github.com/jaher/otp-rattle) - An Erlang/OTP virtual machine in Rattle with AnTT models of its behaviours, built without proofs.
 - [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - A 32-bit Roaring bitmap library with AnTT proofs for conversions between arrays and bitmaps.
 - [coilson](https://github.com/iluebbe/coilson) - JSON with proved contracts, one of nine small libraries that also cover [Hex and Base64](https://github.com/iluebbe/coilback), [CSV](https://github.com/iluebbe/coilcsv), [QR codes](https://github.com/iluebbe/coiltile), [Reed-Solomon codes](https://github.com/iluebbe/coilmend), [dates](https://github.com/iluebbe/coildate), [diffs](https://github.com/iluebbe/coildiff), [shortest paths](https://github.com/iluebbe/coilroute), and [regular expressions](https://github.com/iluebbe/coilregex).
+- [rattle-mark](https://github.com/benelog/rattle-mark) - A Markdown library proved to write only escaped text and listed tags, never to panic and always to end.
+- [Keratine](https://github.com/benelog/keratine) - A web framework with HTTP/2, TLS 1.3, OpenTelemetry tracing and database drivers, proved memory safe, with a proved HTTP parser.
+- [Bob](https://github.com/Bndrwe/bob) - A 3D modeling and path-tracing engine for AI agents, proved memory safe, with proved contracts for its closed-solid check and GLB writer.
+- [evm-rattle](https://github.com/jiayaoqijia/evm-rattle) - An Ethereum Virtual Machine whose opcodes are proved against a specification that follows Ethereum's execution-specs, tested on the official test suite.
+- [Rattletoads](https://github.com/sadovsky/rattletoads) - An NES emulator proved against its own hardware specification, with a proved replay checker for tool-assisted speedruns.
+- [curdle](https://github.com/oddurs/curdle) - A curl-like HTTP/1.1 and TLS 1.3 client with no C or Rust dependencies, proved panic free, with proofs checked in CI.
+- [rattle-async](https://github.com/danieljohnmorris/rattle-async) - Async networking runtime with AnTT contracts on its core scheduler, queue, timer, and DNS state machines; OS reactor drivers are built unproved.
+- [rattle-tls](https://github.com/danieljohnmorris/rattle-tls) - TLS 1.3 client and server library with AnTT contracts on its handshake state machine, record bounds, and X.509 policy; cryptography and transport I/O are built unproved.
 
 ### Proofs in AnTT
 
-- [percolator-rattle](https://github.com/aeyakovenko/percolator-rattle) - Ports part of a perpetuals protocol's Lean proofs to AnTT and grades each theorem against the original.
+- [percolator-antt](https://github.com/aeyakovenko/percolator-antt) - Ports part of a perpetuals protocol's Lean proofs to AnTT and grades each theorem against the original.
 - [svm-antt](https://github.com/aeyakovenko/svm-antt) - A model of the Solana runtime and a certificate checker in AnTT, ported from Lean.
 - [proofscope](https://github.com/dabeeruhlaq12-cell/proofscope) - Compares dependency graphs and axioms between Lean's Mathlib and its AnTT translation.
 
 ### Ports and Backends
 
 - [rattle-wasm](https://github.com/mikamika06/rattle-wasm) - An unverified WebAssembly backend that matches the output of the upstream example programs.
-- [Rattle for arm64 macOS](https://github.com/punnerud/rattle) - A port to native Apple Silicon that runs small programs, with proofs skipped for now.
+- [Rattle for arm64 macOS](https://github.com/punnerud/rattle-macos) - A port to native Apple Silicon that runs small programs, with proofs skipped for now.
 - [rattle-alu](https://github.com/innovisora-ai/rattle-alu) - Compiles an 8-bit Rattle ALU to Verilog with Google XLS, with exhaustive tests.
 - [elf-in-browser](https://github.com/mikamika06/elf-in-browser) - Runs Rattle-built x86-64 executables in the browser through a WebAssembly emulator.
+- [Rattle on QEMU Q35](https://github.com/9elements/rattle-qemu-boot/tree/main/firmware/q35) - Firmware in Rattle that boots Linux on QEMU's Q35 machine, with partial proofs and a feasibility study of verifying firmware.
 
 ## Related Lists
 
