@@ -99,6 +99,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattlings](https://github.com/fkodom/rattlings) - Small rustlings-style exercises for reading and writing Rattle, not yet checked by the compiler.
 - [Rattle by Example](https://rattlebyexample.com/) - Illustrated lessons pair annotated programs with small edits and recorded compiler or test output.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
+- [rattle-lang.org](https://rattle-lang.org/) - Unofficial community field guide with an interactive host checker, threat-model trust boundary explorer, annotated walkthroughs, glossary, and PR-open ecosystem index.
 
 ## Projects
 
