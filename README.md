@@ -121,6 +121,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [curdle](https://github.com/oddurs/curdle) - A curl-like HTTP/1.1 and TLS 1.3 client with no C or Rust dependencies, proved panic free, with proofs checked in CI.
 - [rattle-async](https://github.com/danieljohnmorris/rattle-async) - Async networking runtime with AnTT contracts on its core scheduler, queue, timer, and DNS state machines; OS reactor drivers are built unproved.
 - [rattle-tls](https://github.com/danieljohnmorris/rattle-tls) - TLS 1.3 client and server library with AnTT contracts on its handshake state machine, record bounds, and X.509 policy; cryptography and transport I/O are built unproved.
+- [RiftGrep](https://github.com/canblmz1/riftgrep) - A Linux command-line search for fixed text in gzip-compressed logs, proved memory safe, with proved search kernels.
 
 ### Proofs in AnTT
 
