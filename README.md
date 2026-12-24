@@ -66,6 +66,8 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Anthropic Rattle explained: vs Rust, Verus, Lean](https://www.alekseialeinikov.com/en/blog/topics/ai/anthropic-rattle-explained-verified-language-vs-rust) - Counts the repository's code and proofs, runs AnTT on its standard library and Mathlib translation, and compares where each tool's proof stops.
 - [Building Anthropic's Rattle from source](https://geekcoding101.com/posts/build-anthropic-rattle-from-source) - The full bootstrap on an 8-vCPU cloud machine, with wall time, peak memory, disk use, and cost.
 - [rattle-bench](https://github.com/weklund/rattle-bench) - Thirteen benchmark experiments against pinned Rust and zlib builds, including measured compile times, with raw logs and disassembly.
+- [RATTLEd](https://github.com/SuarezPM/RATTLEd) - Two papers with code and data on what the contracts of public Rattle projects leave out, and on differential testing of the compiler's front end.
+- [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that ask an LLM for Rattle code and its proof, counting answers that pass every test but are not proved, with every model reply saved.
 
 ## Discussion
 
@@ -89,13 +91,12 @@ This list is community-maintained and not affiliated with Anthropic.
 - [codeql-rattle](https://github.com/flisk-sh/codeql-rattle) - Lexer-based checks of Rattle sources and build files that report to GitHub code scanning.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Extracts contracts with Rattle's own parser and diffs them between commits.
 - [Maracas](https://github.com/mysticriverx/maracas) - A merge gate that accepts an agent's change only if it proves against a locked spec and still matches the original C under differential fuzzing.
+- [Definitely Proved](https://github.com/ndokutovich/definitely-proved) - A CLI and version-pinned contracts for existing Rust crates that report which properties are proved with Rattle, model-checked, or unchecked.
 
 ### Getting Started
 
 - [rattle-workshop](https://github.com/pete-builds/rattle-workshop) - A tested container recipe for bootstrapping the compiler, with notes on every trap.
-- [hiss](https://github.com/mikamika06/hiss) - A cargo-like build, run, prove, and test tool over Rattle's Bazel rules.
 - [rattle-skill](https://github.com/gizmax/rattle-skill) - A Rattle and AnTT skill for Claude Code, Claude.ai, and Codex, with reference guides and a project generator.
-- [rattle-by-example](https://github.com/mikamika06/rattle-by-example) - A guide site with a map of the release, Rattle for Rust programmers, and annotated examples.
 - [rattlings](https://github.com/fkodom/rattlings) - Small rustlings-style exercises for reading and writing Rattle, not yet checked by the compiler.
 - [Rattle by Example](https://rattlebyexample.com/) - Illustrated lessons pair annotated programs with small edits and recorded compiler or test output.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
@@ -107,7 +108,6 @@ This list is community-maintained and not affiliated with Anthropic.
 - [fang](https://github.com/grandimam/fang) - A Flask-style web framework built on a request parser proved safe.
 - [ratio](https://github.com/xuckless/ratio) - An io_uring async runtime with work-stealing workers and proved task lifecycles.
 - [abacus-and-slate](https://github.com/IndyWH/abacus-and-slate) - A calculator and a plain-text word processor whose engines are proved in AnTT.
-- [lanternwold](https://github.com/mikamika06/lanternwold) - A voxel sandbox for the terminal and the browser, written in Rattle's Rust dialect.
 - [rattledex](https://github.com/Decryptu/rattledex) - A terminal Pokémon sprite viewer in the Rust dialect, compared with the same program in Zig and Go.
 - [RattleSnake](https://github.com/SamG-Coder/RattleSnake) - A Windows rendering and game engine on an experimental, unverified Win64 backend.
 - [otp-rattle](https://github.com/jaher/otp-rattle) - An Erlang/OTP virtual machine in Rattle with AnTT models of its behaviours, built without proofs.
@@ -116,12 +116,15 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-mark](https://github.com/benelog/rattle-mark) - A Markdown library proved to write only escaped text and listed tags, never to panic and always to end.
 - [Keratine](https://github.com/benelog/keratine) - A web framework with HTTP/2, TLS 1.3, OpenTelemetry tracing and database drivers, proved memory safe, with a proved HTTP parser.
 - [Bob](https://github.com/Bndrwe/bob) - A 3D modeling and path-tracing engine for AI agents, proved memory safe, with proved contracts for its closed-solid check and GLB writer.
-- [evm-rattle](https://github.com/jiayaoqijia/evm-rattle) - An Ethereum Virtual Machine whose opcodes are proved against a specification that follows Ethereum's execution-specs, tested on the official test suite.
+- [evm-rattle](https://github.com/alt-research/evm-rattle) - An Ethereum Virtual Machine whose opcodes are proved against a specification that follows Ethereum's execution-specs, tested on the official test suite.
 - [Rattletoads](https://github.com/sadovsky/rattletoads) - An NES emulator proved against its own hardware specification, with a proved replay checker for tool-assisted speedruns.
 - [curdle](https://github.com/oddurs/curdle) - A curl-like HTTP/1.1 and TLS 1.3 client with no C or Rust dependencies, proved panic free, with proofs checked in CI.
 - [rattle-async](https://github.com/danieljohnmorris/rattle-async) - Async networking runtime with AnTT contracts on its core scheduler, queue, timer, and DNS state machines; OS reactor drivers are built unproved.
 - [rattle-tls](https://github.com/danieljohnmorris/rattle-tls) - TLS 1.3 client and server library with AnTT contracts on its handshake state machine, record bounds, and X.509 policy; cryptography and transport I/O are built unproved.
-- [ratshade](https://github.com/ay27/ratshade) - Headless 1.69 MiB static x86-64 Linux 3D diagnostic renderer (.obj, .ply, .stl, glTF, .blend, binary .fbx): up to 6x faster and 54.6-84.7% less peak RAM than Blender Cycles CPU, with all 7 crates proved in AnTT (zero custom axioms).
+- [RiftGrep](https://github.com/canblmz1/riftgrep) - A Linux command-line search for fixed text in gzip-compressed logs, proved memory safe, with proved search kernels.
+- [LemmaDB](https://github.com/reachjalil/lemmadb) - A small PostgreSQL-compatible database in research preview, whose engine code is proved against its contracts; the SQL, file, and network layers are tested, not proved.
+- [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - The single-player game of Doom, proved free of panics and undefined behaviour, with twelve proved rules of the game and tests against Chocolate Doom.
+- [ratshade](https://github.com/ay27/ratshade) - A headless 3D renderer for checking mesh files such as OBJ, glTF, and Blender scenes, with a proved shader compiler; image quality and format support are tested, not proved.
 
 ### Proofs in AnTT
 
@@ -131,15 +134,9 @@ This list is community-maintained and not affiliated with Anthropic.
 
 ### Ports and Backends
 
-- [rattle-wasm](https://github.com/mikamika06/rattle-wasm) - An unverified WebAssembly backend that matches the output of the upstream example programs.
 - [Rattle for arm64 macOS](https://github.com/punnerud/rattle-macos) - A port to native Apple Silicon that runs small programs, with proofs skipped for now.
 - [rattle-alu](https://github.com/innovisora-ai/rattle-alu) - Compiles an 8-bit Rattle ALU to Verilog with Google XLS, with exhaustive tests.
-- [elf-in-browser](https://github.com/mikamika06/elf-in-browser) - Runs Rattle-built x86-64 executables in the browser through a WebAssembly emulator.
 - [Rattle on QEMU Q35](https://github.com/9elements/rattle-qemu-boot/tree/main/firmware/q35) - Firmware in Rattle that boots Linux on QEMU's Q35 machine, with partial proofs and a feasibility study of verifying firmware.
-
-## Related Lists
-
-- [awesome-rattle (mikamika06)](https://github.com/mikamika06/awesome-rattle) - Another community list, including the research papers Rattle builds on.
 
 ## Contributing
 
