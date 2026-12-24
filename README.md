@@ -134,7 +134,6 @@ This list is community-maintained and not affiliated with Anthropic.
 
 ### Ports and Backends
 
-- [Rattle for arm64 macOS](https://github.com/punnerud/rattle-macos) - A port to native Apple Silicon that runs small programs, with proofs skipped for now.
 - [rattle-alu](https://github.com/innovisora-ai/rattle-alu) - Compiles an 8-bit Rattle ALU to Verilog with Google XLS, with exhaustive tests.
 - [Rattle on QEMU Q35](https://github.com/9elements/rattle-qemu-boot/tree/main/firmware/q35) - Firmware in Rattle that boots Linux on QEMU's Q35 machine, with partial proofs and a feasibility study of verifying firmware.
 
