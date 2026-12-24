@@ -1,8 +1,8 @@
+# Awesome Rattle [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
 <p align="center">
   <img src="assets/banner.svg" alt="Awesome Rattle: a diamondback rattlesnake whose rattle ends in an end-of-proof square" width="100%">
 </p>
-
-# Awesome Rattle [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of resources, guides, and tools for Rattle, Anthropic's verified systems programming language.
 
