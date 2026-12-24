@@ -89,7 +89,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [codeql-rattle](https://github.com/flisk-sh/codeql-rattle) - Lexer-based checks of Rattle sources and build files that report to GitHub code scanning.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Extracts contracts with Rattle's own parser and diffs them between commits.
 - [Maracas](https://github.com/mysticriverx/maracas) - A merge gate that accepts an agent's change only if it proves against a locked spec and still matches the original C under differential fuzzing.
-- [Definitely Proved](https://github.com/ndokutovich/definitely-proved) - A Rust CLI and version-pinned contract packages that adapt existing Rust functions to Rattle, with AnTT specs, proofs, bounded checks and mutants; its rounded-div case study includes a native reproducer and a Rattle-checked proof of an overflow-free fix for six unsigned integer types.
+- [Definitely Proved](https://github.com/ndokutovich/definitely-proved) - A CLI and version-pinned contracts for existing Rust crates that report which properties are proved with Rattle, model-checked, or unchecked.
 
 ### Getting Started
 
