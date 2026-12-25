@@ -133,6 +133,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Rayon-style parallel collections with proved contracts for maps, reductions, searches, and stable sorting.
 - [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with joins, grouping, CSV, Arrow, and Parquet; core operations such as filters and joins have proved contracts, while lazy queries are only tested.
 - [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, clustering, and pipelines, proved free of out-of-bounds access and integer overflow; model quality is tested, not proved.
+- [Proven](https://github.com/proven-api/Proven) - An API framework in which a coding agent writes the handlers and proofs, and code that breaks an approved contract gets no release build.
 
 ### Proofs in AnTT
 
