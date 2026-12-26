@@ -97,6 +97,8 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Extracts contracts with Rattle's own parser and diffs them between commits.
 - [Maracas](https://github.com/mysticriverx/maracas) - A merge gate that accepts an agent's change only if it proves against a locked spec and still matches the original C under differential fuzzing.
 - [Definitely Proved](https://github.com/ndokutovich/definitely-proved) - A CLI and version-pinned contracts for existing Rust crates that report which properties are proved with Rattle, model-checked, or unchecked.
+- [rattle-lens](https://github.com/Aschere1/rattle-lens) - A browser and command-line checker that explains contracts in plain English and flags ones weakened between versions, using text rules rather than AnTT.
+- [Couplet](https://github.com/notrabbits/rattle-couplet) - Checks whether two different results can both satisfy a function's contract for the same input, and shows a pair confirmed by AnTT when it finds one.
 
 ### Getting Started
 
@@ -133,7 +135,8 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Rayon-style parallel collections with proved contracts for maps, reductions, searches, and stable sorting.
 - [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with joins, grouping, CSV, Arrow, and Parquet; core operations such as filters and joins have proved contracts, while lazy queries are only tested.
 - [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, clustering, and pipelines, proved free of out-of-bounds access and integer overflow; model quality is tested, not proved.
-- [Proven](https://github.com/proven-api/Proven) - An API framework in which a coding agent writes the handlers and proofs, and code that breaks an approved contract gets no release build.
+- [RattleSQL](https://github.com/RattleSQL/RattleSQL) - A SQLite file reader in Rattle with a proved integer decoder; queries are tested against SQLite, and proofs for writes and crash recovery are planned.
+- [Proven](https://github.com/proven-api/Proven) - An experimental API framework in which a coding agent writes the handlers and proofs. You can prove an API with your own build of the compiler and plain Bazel; the installed SDK proves only its starter app, and more takes a second reviewer and an operator.
 
 ### Proofs in AnTT
 
