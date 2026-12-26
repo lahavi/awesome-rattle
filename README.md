@@ -87,6 +87,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-editors](https://github.com/christopherkarani/rattle-editors) - A tree-sitter grammar, a VS Code extension using the AnTT language server, and Neovim and Helix support, with AnTT highlighted inside contracts.
 - [tree-sitter-rattle](https://github.com/dabeeruhlaq12-cell/tree-sitter-rattle) - A tree-sitter grammar with a VS Code extension and a browser playground.
 - [antt-vscode](https://github.com/zwade/antt-vscode) - A VS Code client for the AnTT language server with diagnostics, hover, go-to-definition, and formatting.
+- [RattleAddons](https://github.com/AxelKrantz/RattleAddons) - A tree-sitter grammar, a VS Code extension, a syntax-only language server, a doc generator, a linter, and Neovim, Helix and Zed configs.
 
 ### Proof Auditing
 
