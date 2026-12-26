@@ -107,6 +107,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattlings](https://github.com/fkodom/rattlings) - Small rustlings-style exercises for reading and writing Rattle, not yet checked by the compiler.
 - [Rattle by Example](https://rattlebyexample.com/) - Illustrated lessons pair annotated programs with small edits and recorded compiler or test output.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
+- [Rewrite Everything](https://rewriteeverything.org/) - An open coordination board tracking verified Rattle rewrites of common libraries and subsystems with per-target verification layer contracts.
 
 ## Projects
 
