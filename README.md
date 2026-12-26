@@ -133,9 +133,10 @@ This list is community-maintained and not affiliated with Anthropic.
 - [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - The single-player game of Doom, proved free of panics and undefined behaviour, with twelve proved rules of the game and tests against Chocolate Doom.
 - [ratshade](https://github.com/ay27/ratshade) - A headless 3D renderer for checking mesh files such as OBJ, glTF, and Blender scenes, with a proved shader compiler; image quality and format support are tested, not proved.
 - [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Rayon-style parallel collections with proved contracts for maps, reductions, searches, and stable sorting.
-- [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with joins, grouping, CSV, Arrow, and Parquet; core operations such as filters and joins have proved contracts, while lazy queries are only tested.
+- [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with joins, grouping, CSV, Arrow, and Parquet; every public function has a proved contract, from joins and lazy queries to the file readers and writers.
 - [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, clustering, and pipelines; fits, predictions, metrics, and saved models have proved contracts, while model quality is only tested.
 - [RattleSQL](https://github.com/RattleSQL/RattleSQL) - A SQLite file reader in Rattle with a proved integer decoder; queries are tested against SQLite, and proofs for writes and crash recovery are planned.
+- [Proven](https://github.com/proven-api/Proven) - An experimental API framework in which a coding agent writes the handlers and proofs. You can prove an API with your own build of the compiler and plain Bazel; the installed SDK proves only its starter app, and more takes a second reviewer and an operator.
 
 ### Proofs in AnTT
 
