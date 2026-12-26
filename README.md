@@ -138,6 +138,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [RattleSQL](https://github.com/RattleSQL/RattleSQL) - A SQLite file reader in Rattle with a proved integer decoder; queries are tested against SQLite, and proofs for writes and crash recovery are planned.
 - [Proven](https://github.com/proven-api/Proven) - An experimental API framework in which a coding agent writes the handlers and proofs. You can prove an API with your own build of the compiler and plain Bazel; the installed SDK proves only its starter app, and more takes a second reviewer and an operator.
 - [rattle-tensor](https://github.com/alexvresearch/rattle-tensor) - N-dimensional arrays with gradients, layers, and optimizers, proved as exact floating-point operations; that the slopes are true derivatives is tested, not proved.
+- [rattle-linear-algebra](https://github.com/alexvresearch/rattle-linear-algebra) - Dense linear algebra with linear systems, least squares, singular values, and symmetric eigenvalues; contracts prove the exact rounded steps, while accuracy is only tested.
 
 ### Proofs in AnTT
 
