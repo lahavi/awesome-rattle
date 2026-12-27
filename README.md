@@ -141,6 +141,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-tensor](https://github.com/alexvresearch/rattle-tensor) - N-dimensional arrays with gradients, layers, and optimizers, proved as exact floating-point operations; that the slopes are true derivatives is tested, not proved.
 - [rattle-linear-algebra](https://github.com/alexvresearch/rattle-linear-algebra) - Dense linear algebra with linear systems, least squares, singular values, and symmetric eigenvalues; contracts prove the exact rounded steps, while accuracy is only tested.
 - [tetris-forever](https://github.com/monism123/tetris-forever) - A proof that modern Tetris can be played forever without hold or previews, using a proved checker for a table of 262 million positions; the browser game is tested, not proved.
+- [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS GUI library for Open Rattle with AppKit windows, input events, and Core Graphics drawing on Apple Silicon.
 
 ### Proofs in AnTT
 
