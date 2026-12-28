@@ -109,6 +109,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Rattle by Example](https://rattlebyexample.com/) - Illustrated lessons pair annotated programs with small edits and recorded compiler or test output.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
 - [rattle-lang.org](https://rattle-lang.org/) - An unofficial guide with a host readiness checker, annotated code walkthroughs, and a threat-model explainer.
+- [maraca.dev](https://maraca.dev/) - Package registry, zero-Bazel build driver, Bazel BCR and RFC 0000 `cargo rattle` sparse index, and compiler-neutral Crater for Rattle and AnTT.
 
 ## Projects
 
