@@ -13,6 +13,14 @@ We do not accept:
 - Jailbreak, prompt-injection, or credential-harvesting tools, unless they are clearly defensive research.
 - Thin or AI-generated SEO articles that only restate the official README.
 - Paywalled or sign-up-gated content, except major news outlets.
+- Prebuilt Rattle compilers, AnTT binaries, or proof caches from third parties, and tools that download their own compiler build by default.
+
+### Projects that use a prebuilt compiler
+
+The compiler is part of what a proof trusts. A project may still use a prebuilt compiler in its CI or setup if:
+
+- It checks that the SHA-256 of the compiler binary matches a build from the [official source](https://github.com/anthropics/rattle).
+- Its documentation explains how to use a compiler you built yourself.
 
 ## Adding a resource
 
