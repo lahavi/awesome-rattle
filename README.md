@@ -72,6 +72,9 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-bench](https://github.com/weklund/rattle-bench) - Thirteen benchmark experiments against pinned Rust and zlib builds, including measured compile times, with raw logs and disassembly.
 - [RATTLEd](https://github.com/SuarezPM/RATTLEd) - Two papers with code and data on what the contracts of public Rattle projects leave out, and on differential testing of the compiler's front end.
 - [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that ask an LLM for Rattle code and its proof, counting answers that pass every test but are not proved, with every model reply saved.
+- [Where the joules go in verified code](https://chakibbelgaid.com/writing/rattle-zlib-energy/) - Measures the CPU energy of the verified zlib against Rust and C codecs, and the energy that checking its proofs adds to a build, with raw logs.
+- [Building Rattle and trying it from a web server to proofs](https://qiita.com/Wanyaldee/items/d1aaeee37a92e9e37b22) - Bootstraps the compiler, writes three small programs, has an agent prove two contracts, and plants bugs to test the proofs, in Japanese.
+- [Don't read the code, prove it](https://vanja.io/anthropic-rattle/) - Three Claude models write AnTT proofs for seven challenges in a loop judged by the proof checker, with an example of a weak specification that accepts useless code.
 
 ## Discussion
 
@@ -109,6 +112,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [Rattle by Example](https://rattlebyexample.com/) - Illustrated lessons pair annotated programs with small edits and recorded compiler or test output.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
 - [rattle-lang.org](https://rattle-lang.org/) - An unofficial guide with a host readiness checker, annotated code walkthroughs, and a threat-model explainer.
+- [rattle-lemmas](https://github.com/BackendCat/rattle-lemmas) - A command-line and MCP search for lemmas already proved in Rattle's libraries, by goal, name, or phrase, plus a small library of extra lemmas.
 
 ## Projects
 
@@ -142,12 +146,16 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-tensor](https://github.com/alexvresearch/rattle-tensor) - N-dimensional arrays with gradients, layers, and optimizers, proved as exact floating-point operations; that the slopes are true derivatives is tested, not proved.
 - [rattle-linear-algebra](https://github.com/alexvresearch/rattle-linear-algebra) - Dense linear algebra with linear systems, least squares, singular values, and symmetric eigenvalues; contracts prove the exact rounded steps, while accuracy is only tested.
 - [tetris-forever](https://github.com/monism123/tetris-forever) - A proof that modern Tetris can be played forever without hold or previews, using a proved checker for a table of 262 million positions; the browser game is tested, not proved.
+- [ratnes](https://github.com/mikolalysenko/ratnes) - An NES emulator that doubles as a formal model of the console, proved total in CI and built to prove lower bounds on speedruns; its accuracy against real hardware is tested, not proved.
+- [rattlesnake](https://github.com/BastianMIllan/rattlesnake) - A Solana sBPF interpreter proved equal to a formal specification that is tested against Agave; its faster Fang engine is a prototype and mostly unproved.
+- [diamondback](https://github.com/haileyok/diamondback) - An AT Protocol personal data server proved memory safe down to its machine code in CI, with functional proofs for parts of its storage, parsing, and encoding.
 
 ### Proofs in AnTT
 
 - [percolator-antt](https://github.com/aeyakovenko/percolator-antt) - Ports part of a perpetuals protocol's Lean proofs to AnTT and grades each theorem against the original.
 - [svm-antt](https://github.com/aeyakovenko/svm-antt) - A model of the Solana runtime and a certificate checker in AnTT, ported from Lean.
 - [proofscope](https://github.com/dabeeruhlaq12-cell/proofscope) - Compares dependency graphs and axioms between Lean's Mathlib and its AnTT translation.
+- [rattle-constant-time](https://github.com/jlov7/rattle-constant-time) - Proofs, checked in CI, that 18 compiled cryptographic functions run the same instructions and touch the same addresses whatever the secrets are, under stated conditions.
 
 ### Ports and Backends
 
