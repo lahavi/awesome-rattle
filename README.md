@@ -72,6 +72,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-bench](https://github.com/weklund/rattle-bench) - Thirteen benchmark experiments against pinned Rust and zlib builds, including measured compile times, with raw logs and disassembly.
 - [RATTLEd](https://github.com/SuarezPM/RATTLEd) - Two papers with code and data on what the contracts of public Rattle projects leave out, and on differential testing of the compiler's front end.
 - [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that ask an LLM for Rattle code and its proof, counting answers that pass every test but are not proved, with every model reply saved.
+- [rattle-lab](https://github.com/csa7mdm/rattle-lab) - Logs of two source builds on Intel and AMD with the same SHA-256, and a rerun of the upstream zlib benchmark on a Cascade Lake VM (1.24x libdeflate on whole files); proofs not audited.
 
 ## Discussion
 
