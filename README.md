@@ -152,6 +152,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [diamondback](https://github.com/haileyok/diamondback) - An AT Protocol personal data server proved memory safe down to its machine code in CI, with functional proofs for parts of its storage, parsing, and encoding.
 - [rat-sdk](https://github.com/fwmu/rat-sdk) - A library for Solana programs, with a starter and examples; account parsing and the examples' money rules are proved, while the unsafe glue and the on-chain bytecode are tested, not proved.
 - [Rattlebuild](https://github.com/renaesop/rattlebuild) - A JavaScript, TypeScript, and CSS bundler for Node.js and the browser, written partly in Rattle; nothing is proved, and its WebAssembly backend is unverified.
+- [RattleView](https://github.com/lhassa8/rattleview) - Kit for native macOS apps on Apple silicon, with app logic proved by the official compiler, a trusted Rust shell around AppKit, and ten examples.
 
 ### Proofs in AnTT
 
