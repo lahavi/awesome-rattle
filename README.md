@@ -157,6 +157,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows and drawing for Open Rattle on Apple Silicon. Integer window geometry and some event rules are proved, while the full GUI is built unproved.
 - [cpf-gemeo](https://github.com/Takeshi-mi/cpf-gemeo) - A terminal program in Portuguese that finds the valid Brazilian taxpayer numbers one digit away from a given one, with proofs that it finds them all and that almost 1 in 6 valid numbers has at least one.
 - [Rattle Queue (Diamondback)](https://github.com/MacHatter1/rattle-queue) - An in-memory job queue with expiring leases and bounded retries; the rules for a single job, such as rejecting stale receipts, are proved, while the queue itself is tested.
+- [RattleView](https://github.com/lhassa8/rattleview) - A kit for native Mac apps written in Rattle; an app's source can be proved, while the Mac program is built with the Rust compiler and only tested.
 
 ### Proofs in AnTT
 
