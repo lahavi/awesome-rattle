@@ -156,6 +156,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows and drawing for Open Rattle on Apple Silicon. Integer window geometry and some event rules are proved, while the full GUI is built unproved.
 - [cpf-gemeo](https://github.com/Takeshi-mi/cpf-gemeo) - A terminal program in Portuguese that finds the valid Brazilian taxpayer numbers one digit away from a given one, with proofs that it finds them all and that almost 1 in 6 valid numbers has at least one.
 - [Rattle Queue (Diamondback)](https://github.com/MacHatter1/rattle-queue) - An in-memory job queue with expiring leases and bounded retries; the rules for a single job, such as rejecting stale receipts, are proved, while the queue itself is tested.
+- [ChronoVM](https://github.com/apenugon/chronovm) - A Linux KVM microVM cloud for parallel AI agent swarms whose `agentvmm-rt` hypervisor is built in Rattle (`rattle verdict -O3`) with AnTT-checked syscall bounds and `O_NOFOLLOW` contracts; open-proof / closed-source VMM with public verdict, TCB disclosure, and fuzz suite (`proofs/`), while the edge control plane runs in standard Rust.
 
 ### Proofs in AnTT
 
