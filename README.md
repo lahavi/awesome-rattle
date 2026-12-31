@@ -115,6 +115,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-lang.org](https://rattle-lang.org/) - An unofficial guide with a host readiness checker, annotated code walkthroughs, and a threat-model explainer.
 - [rattle-lemmas](https://github.com/BackendCat/rattle-lemmas) - A command-line and MCP search for lemmas already proved in Rattle's libraries, by goal, name, or phrase, plus a small library of extra lemmas.
 - [Rattlify](https://hirademami.github.io/rattlify/) - A browser course with 65 short lessons, eight contract puzzles, a game and a printable cheat sheet, in 11 languages.
+- [Rattlery](https://rattlery.dev) - Package manager and registry for Rattle, with signed uploads in a public log and proof re-checks.
 
 ## Projects
 
