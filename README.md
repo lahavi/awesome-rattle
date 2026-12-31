@@ -96,7 +96,7 @@ This list is community-maintained and not affiliated with Anthropic.
 
 - [rattle-assure](https://github.com/EuanSmith2/rattle-assure) - Reports what a project's proofs rest on, such as unproved functions, axioms, and FFI, and catches weakened contracts between commits.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Lists what a person still has to review in a proved program and flags contracts that say less than they seem to.
-- [rattle-guard](https://github.com/Krshs90/rattle-guard) - A static checker and GitHub Action that flags misleading contracts, unproved targets, axioms, and foreign code, without running AnTT.
+- [rattle-guard](https://github.com/ProofGap/rattle-guard) - A static checker and GitHub Action that flags misleading contracts, unproved targets, axioms, and foreign code, without running AnTT.
 - [codeql-rattle](https://github.com/flisk-sh/codeql-rattle) - Lexer-based checks of Rattle sources and build files that report to GitHub code scanning.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Extracts contracts with Rattle's own parser and diffs them between commits.
 - [Maracas](https://github.com/mysticriverx/maracas) - A merge gate that accepts an agent's change only if it proves against a locked spec and still matches the original C under differential fuzzing.
@@ -114,6 +114,8 @@ This list is community-maintained and not affiliated with Anthropic.
 - [RattleMac](https://github.com/Etan330/rattle-mac) - Runs upstream AnTT and Rattle checks from macOS in a local x86-64 container or over SSH, with AnTT built from official source.
 - [rattle-lang.org](https://rattle-lang.org/) - An unofficial guide with a host readiness checker, annotated code walkthroughs, and a threat-model explainer.
 - [rattle-lemmas](https://github.com/BackendCat/rattle-lemmas) - A command-line and MCP search for lemmas already proved in Rattle's libraries, by goal, name, or phrase, plus a small library of extra lemmas.
+- [Rattlify](https://hirademami.github.io/rattlify/) - A browser course with 65 short lessons, eight contract puzzles, a game and a printable cheat sheet, in 11 languages.
+- [Rattlery](https://rattlery.dev) - Package manager and registry for Rattle, with signed uploads in a public log and proof re-checks.
 
 ## Projects
 
@@ -152,7 +154,10 @@ This list is community-maintained and not affiliated with Anthropic.
 - [diamondback](https://github.com/haileyok/diamondback) - An AT Protocol personal data server proved memory safe down to its machine code in CI, with functional proofs for parts of its storage, parsing, and encoding.
 - [rat-sdk](https://github.com/fwmu/rat-sdk) - A library for Solana programs, with a starter and examples; account parsing and the examples' money rules are proved, while the unsafe glue and the on-chain bytecode are tested, not proved.
 - [Rattlebuild](https://github.com/renaesop/rattlebuild) - A JavaScript, TypeScript, and CSS bundler for Node.js and the browser, written partly in Rattle; nothing is proved, and its WebAssembly backend is unverified.
-- [RattleView](https://github.com/lhassa8/rattleview) - Kit for native macOS apps on Apple silicon, with app logic proved by the official compiler, a trusted Rust shell around AppKit, and ten examples.
+- [RattleKit](https://github.com/KunPang1/RattleKit) - Native macOS windows and drawing for Open Rattle on Apple Silicon. Integer window geometry and some event rules are proved, while the full GUI is built unproved.
+- [cpf-gemeo](https://github.com/Takeshi-mi/cpf-gemeo) - A terminal program in Portuguese that finds the valid Brazilian taxpayer numbers one digit away from a given one, with proofs that it finds them all and that almost 1 in 6 valid numbers has at least one.
+- [Rattle Queue (Diamondback)](https://github.com/MacHatter1/rattle-queue) - An in-memory job queue with expiring leases and bounded retries; the rules for a single job, such as rejecting stale receipts, are proved, while the queue itself is tested.
+- [RattleView](https://github.com/lhassa8/rattleview) - A kit for native Mac apps written in Rattle; an app's source can be proved, while the Mac program is built with the Rust compiler and only tested.
 
 ### Proofs in AnTT
 

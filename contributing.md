@@ -13,7 +13,8 @@ We do not accept:
 - Jailbreak, prompt-injection, or credential-harvesting tools, unless they are clearly defensive research.
 - Thin or AI-generated SEO articles that only restate the official README.
 - Paywalled or sign-up-gated content, except major news outlets.
-- Prebuilt Rattle compilers, AnTT binaries, or proof caches from third parties, and tools that download their own compiler build by default.
+- Prebuilt Rattle compilers, AnTT binaries, or proof caches from third parties.
+- Tools that download a prebuilt compiler without the user choosing it. An optional download is fine if it's opt-in and meets the rules below.
 
 ### Projects that use a prebuilt compiler
 
